@@ -1,0 +1,39 @@
+# Gmail API
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.100.0
+
+# Text Processing
+beautifulsoup4==4.12.3
+html2text==2024.2.26
+
+# Data Validation - Python 3.9 compatible
+pydantic>=2.9.0
+pydantic-core>=2.23.0
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Local LLM Integration
+requests==2.31.0
+
+# Web Dashboard - Python 3.9 compatible versions
+streamlit==1.32.0
+plotly==5.18.0
+pandas==2.0.3
+openpyxl==3.1.5
+
+# Data Processing
+python-dateutil==2.8.2
+
+# LangGraph
+langgraph>=0.2.0
+
+# Job Scheduling
+schedule==1.2.0
+
+# Testing
+pytest==7.4.4
+
+# Type hints
+typing-extensions>=4.12.0
